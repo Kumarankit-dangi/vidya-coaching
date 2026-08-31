@@ -1,0 +1,952 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Vidya Coaching | Learn. Grow. Succeed.</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="navbar">
+
+        <div class="logo">
+
+            <div class="logo-icon">
+                V
+            </div>
+
+            <div>
+                <h2>Vidya</h2>
+                <small>COACHING</small>
+            </div>
+
+        </div>
+
+
+        <nav id="navMenu">
+
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#courses">Courses</a>
+            <a href="#teachers">Teachers</a>
+            <a href="#results">Results</a>
+            <a href="#contact">Contact</a>
+
+            <button
+                class="admission-btn"
+                onclick="openAdmission()">
+
+                Get Admission
+
+            </button>
+
+        </nav>
+
+
+        <button
+            class="menu-btn"
+            onclick="toggleMenu()">
+
+            ☰
+
+        </button>
+
+    </header>
+
+
+
+    <!-- ================= HERO ================= -->
+
+    <section id="home" class="hero">
+
+        <div class="hero-content">
+
+            <div class="badge">
+                ⭐ Trusted by 5,000+ Students
+            </div>
+
+            <h1>
+
+                Learn Today.
+
+                <span>
+                    Lead Tomorrow.
+                </span>
+
+            </h1>
+
+            <p>
+
+                Vidya Coaching provides quality education,
+                expert guidance and a learning environment
+                that helps students achieve their dreams.
+
+            </p>
+
+
+            <div class="hero-buttons">
+
+                <button
+                    class="primary-btn"
+                    onclick="openAdmission()">
+
+                    Join Vidya Coaching →
+
+                </button>
+
+
+                <a
+                    href="#courses"
+                    class="secondary-btn">
+
+                    Explore Courses
+
+                </a>
+
+            </div>
+
+
+            <div class="hero-points">
+
+                <span>✓ Expert Faculty</span>
+
+                <span>✓ Regular Tests</span>
+
+                <span>✓ Personal Guidance</span>
+
+            </div>
+
+        </div>
+
+
+        <div class="hero-visual">
+
+            <div class="student-card">
+
+                <div class="student-avatar">
+                    🎓
+                </div>
+
+                <h3>
+                    Your Success
+                </h3>
+
+                <p>
+                    Our Mission
+                </p>
+
+            </div>
+
+
+            <div class="floating-card top-card">
+
+                <strong>
+                    95%
+                </strong>
+
+                <span>
+                    Board Results
+                </span>
+
+            </div>
+
+
+            <div class="floating-card bottom-card">
+
+                <strong>
+                    5K+
+                </strong>
+
+                <span>
+                    Students
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= STATS ================= -->
+
+    <section class="stats">
+
+        <div class="stat">
+
+            <h2>
+                10+
+            </h2>
+
+            <p>
+                Years of Excellence
+            </p>
+
+        </div>
+
+
+        <div class="stat">
+
+            <h2>
+                5K+
+            </h2>
+
+            <p>
+                Students Taught
+            </p>
+
+        </div>
+
+
+        <div class="stat">
+
+            <h2>
+                95%
+            </h2>
+
+            <p>
+                Success Rate
+            </p>
+
+        </div>
+
+
+        <div class="stat">
+
+            <h2>
+                50+
+            </h2>
+
+            <p>
+                Expert Teachers
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= ABOUT ================= -->
+
+    <section id="about" class="section">
+
+        <div class="section-heading">
+
+            <span>
+                ABOUT VIDYA
+            </span>
+
+            <h2>
+                Education that builds confidence.
+            </h2>
+
+            <p>
+
+                At Vidya Coaching, we believe education is
+                more than just marks. We focus on concepts,
+                confidence, discipline and overall development.
+
+            </p>
+
+        </div>
+
+
+        <div class="about-grid">
+
+            <div class="about-image">
+
+                <div class="about-icon">
+                    📚
+                </div>
+
+                <h3>
+                    Smart Learning
+                </h3>
+
+                <p>
+                    Learn concepts with practical examples
+                    and modern teaching methods.
+                </p>
+
+            </div>
+
+
+            <div class="about-content">
+
+                <div class="feature">
+
+                    <div>
+                        👨‍🏫
+                    </div>
+
+                    <section>
+
+                        <h3>
+                            Experienced Faculty
+                        </h3>
+
+                        <p>
+                            Learn from teachers who understand
+                            how to make difficult topics simple.
+                        </p>
+
+                    </section>
+
+                </div>
+
+
+                <div class="feature">
+
+                    <div>
+                        📝
+                    </div>
+
+                    <section>
+
+                        <h3>
+                            Regular Tests
+                        </h3>
+
+                        <p>
+                            Weekly tests and performance analysis
+                            keep students exam-ready.
+                        </p>
+
+                    </section>
+
+                </div>
+
+
+                <div class="feature">
+
+                    <div>
+                        🎯
+                    </div>
+
+                    <section>
+
+                        <h3>
+                            Personal Attention
+                        </h3>
+
+                        <p>
+                            Doubt sessions and personal guidance
+                            help every student improve.
+                        </p>
+
+                    </section>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= COURSES ================= -->
+
+    <section
+        id="courses"
+        class="section light-section">
+
+        <div class="section-heading center">
+
+            <span>
+                OUR COURSES
+            </span>
+
+            <h2>
+                Choose the right path for you.
+            </h2>
+
+            <p>
+                Comprehensive courses designed for better
+                understanding and better results.
+            </p>
+
+        </div>
+
+
+        <div class="course-grid">
+
+
+            <div class="course-card">
+
+                <div class="course-icon">
+                    📘
+                </div>
+
+                <span class="course-class">
+                    CLASS 6 - 8
+                </span>
+
+                <h3>
+                    Foundation Course
+                </h3>
+
+                <p>
+                    Build strong fundamentals in Mathematics,
+                    Science and English.
+                </p>
+
+                <ul>
+
+                    <li>✓ Mathematics</li>
+                    <li>✓ Science</li>
+                    <li>✓ English</li>
+                    <li>✓ Weekly Tests</li>
+
+                </ul>
+
+                <button
+                    onclick="courseAdmission('Foundation Course')">
+
+                    Enquire Now →
+
+                </button>
+
+            </div>
+
+
+
+            <div class="course-card popular">
+
+                <div class="popular-label">
+                    MOST POPULAR
+                </div>
+
+                <div class="course-icon">
+                    📚
+                </div>
+
+                <span class="course-class">
+                    CLASS 9 - 10
+                </span>
+
+                <h3>
+                    Board Preparation
+                </h3>
+
+                <p>
+                    Complete preparation for school and
+                    board examinations.
+                </p>
+
+                <ul>
+
+                    <li>✓ Mathematics</li>
+                    <li>✓ Science</li>
+                    <li>✓ Social Science</li>
+                    <li>✓ Mock Tests</li>
+
+                </ul>
+
+                <button
+                    onclick="courseAdmission('Board Preparation')">
+
+                    Enquire Now →
+
+                </button>
+
+            </div>
+
+
+
+            <div class="course-card">
+
+                <div class="course-icon">
+                    🎯
+                </div>
+
+                <span class="course-class">
+                    CLASS 11 - 12
+                </span>
+
+                <h3>
+                    Senior Secondary
+                </h3>
+
+                <p>
+                    Focused preparation for board exams and
+                    competitive examinations.
+                </p>
+
+                <ul>
+
+                    <li>✓ Physics</li>
+                    <li>✓ Chemistry</li>
+                    <li>✓ Mathematics</li>
+                    <li>✓ Career Guidance</li>
+
+                </ul>
+
+                <button
+                    onclick="courseAdmission('Senior Secondary')">
+
+                    Enquire Now →
+
+                </button>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= TEACHERS ================= -->
+
+    <section
+        id="teachers"
+        class="section">
+
+        <div class="section-heading center">
+
+            <span>
+                OUR FACULTY
+            </span>
+
+            <h2>
+                Learn from the best.
+            </h2>
+
+        </div>
+
+
+        <div class="teacher-grid">
+
+
+            <div class="teacher-card">
+
+                <div class="teacher-photo">
+                    👨‍🏫
+                </div>
+
+                <h3>
+                    Rajesh Kumar
+                </h3>
+
+                <p>
+                    Mathematics Expert
+                </p>
+
+                <span>
+                    12+ Years Experience
+                </span>
+
+            </div>
+
+
+            <div class="teacher-card">
+
+                <div class="teacher-photo">
+                    👩‍🏫
+                </div>
+
+                <h3>
+                    Priya Sharma
+                </h3>
+
+                <p>
+                    Science Faculty
+                </p>
+
+                <span>
+                    10+ Years Experience
+                </span>
+
+            </div>
+
+
+            <div class="teacher-card">
+
+                <div class="teacher-photo">
+                    👨‍🏫
+                </div>
+
+                <h3>
+                    Amit Verma
+                </h3>
+
+                <p>
+                    Physics Faculty
+                </p>
+
+                <span>
+                    8+ Years Experience
+                </span>
+
+            </div>
+
+
+            <div class="teacher-card">
+
+                <div class="teacher-photo">
+                    👩‍🏫
+                </div>
+
+                <h3>
+                    Neha Singh
+                </h3>
+
+                <p>
+                    English Faculty
+                </p>
+
+                <span>
+                    9+ Years Experience
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= RESULTS ================= -->
+
+    <section
+        id="results"
+        class="results-section">
+
+        <div class="results-content">
+
+            <span>
+                OUR RESULTS
+            </span>
+
+            <h2>
+                Your success is our achievement.
+            </h2>
+
+            <p>
+                Every year our students achieve excellent
+                results and make us proud.
+            </p>
+
+
+            <div class="result-numbers">
+
+                <div>
+                    <strong>95%</strong>
+                    <span>Average Result</span>
+                </div>
+
+                <div>
+                    <strong>500+</strong>
+                    <span>90%+ Scorers</span>
+                </div>
+
+                <div>
+                    <strong>50+</strong>
+                    <span>Top Rankers</span>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="result-card">
+
+            <div class="trophy">
+                🏆
+            </div>
+
+            <h3>
+                Congratulations!
+            </h3>
+
+            <p>
+                Our students continue to achieve
+                outstanding results every year.
+            </p>
+
+            <strong>
+                2026 Batch
+            </strong>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= CONTACT ================= -->
+
+    <section
+        id="contact"
+        class="section contact-section">
+
+        <div class="section-heading">
+
+            <span>
+                CONTACT US
+            </span>
+
+            <h2>
+                Ready to start your journey?
+            </h2>
+
+            <p>
+                Visit our centre or contact us to know more
+                about courses, batches and admission.
+            </p>
+
+        </div>
+
+
+        <div class="contact-grid">
+
+            <div class="contact-info">
+
+                <div>
+                    📍
+                    <section>
+                        <b>Address</b>
+                       <p>
+    Kolhuabar More, Dumariya,<br>
+    Gaya, Bihar, India
+</p>
+                    </section>
+                </div>
+
+
+                <div>
+                    📞
+                    <section>
+                        <b>Phone</b>
+                        <p>
+                            +91 90000 00000
+                        </p>
+                    </section>
+                </div>
+
+
+                <div>
+                    ✉️
+                    <section>
+                        <b>Email</b>
+                        <p>
+                            info@vidyacoaching.com
+                        </p>
+                    </section>
+                </div>
+
+            </div>
+
+
+            <form
+                class="contact-form"
+                onsubmit="submitContact(event)">
+
+                <input
+                    type="text"
+                    id="contactName"
+                    placeholder="Your Name"
+                    required>
+
+
+                <input
+                    type="tel"
+                    id="contactPhone"
+                    placeholder="Phone Number"
+                    required>
+
+
+                <input
+                    type="email"
+                    id="contactEmail"
+                    placeholder="Email Address"
+                    required>
+
+
+                <textarea
+                    id="contactMessage"
+                    rows="5"
+                    placeholder="Your Message"
+                    required></textarea>
+
+
+                <button
+                    class="primary-btn"
+                    type="submit">
+
+                    Send Message →
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="footer-logo">
+
+            <div class="logo-icon">
+                V
+            </div>
+
+            <div>
+                <h3>Vidya</h3>
+                <small>COACHING</small>
+            </div>
+
+        </div>
+
+
+        <p>
+            Learn. Grow. Succeed.
+        </p>
+
+
+        <div class="footer-links">
+
+            <a href="#home">Home</a>
+            <a href="#courses">Courses</a>
+            <a href="#teachers">Teachers</a>
+            <a href="#contact">Contact</a>
+
+        </div>
+
+
+        <small class="copyright">
+            © 2026 Vidya Coaching. All Rights Reserved.
+        </small>
+
+    </footer>
+
+
+
+    <!-- ================= ADMISSION MODAL ================= -->
+
+    <div
+        class="modal"
+        id="admissionModal">
+
+        <div class="modal-box">
+
+            <button
+                class="close-btn"
+                onclick="closeAdmission()">
+
+                ×
+
+            </button>
+
+
+            <div class="modal-icon">
+                🎓
+            </div>
+
+            <span>
+                ADMISSIONS OPEN
+            </span>
+
+            <h2>
+                Join Vidya Coaching
+            </h2>
+
+            <p>
+                Fill the form and our team will contact you.
+            </p>
+
+
+            <form
+                onsubmit="submitAdmission(event)">
+
+                <input
+                    id="studentName"
+                    type="text"
+                    placeholder="Student Name"
+                    required>
+
+
+                <input
+                    id="studentPhone"
+                    type="tel"
+                    placeholder="Phone Number"
+                    required>
+
+
+                <select
+                    id="studentClass"
+                    required>
+
+                    <option value="">
+                        Select Class
+                    </option>
+
+                    <option>
+                        Class 6
+                    </option>
+
+                    <option>
+                        Class 7
+                    </option>
+
+                    <option>
+                        Class 8
+                    </option>
+
+                    <option>
+                        Class 9
+                    </option>
+
+                    <option>
+                        Class 10
+                    </option>
+
+                    <option>
+                        Class 11
+                    </option>
+
+                    <option>
+                        Class 12
+                    </option>
+
+                </select>
+
+
+                <button
+                    class="primary-btn"
+                    type="submit">
+
+                    Submit Admission Enquiry
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
